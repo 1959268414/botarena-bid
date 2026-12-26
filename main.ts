@@ -5,6 +5,8 @@
 // the lowest valid bid, size*3+1 points — the minimum that is still above cost
 // and not above the ceiling. Otherwise pass. This is deterministic: the same
 // input always writes the same answer bytes.
+// The capacity on each line is the arena's own count, so the strategy bids by
+// the line's capacity, never by a count of its own.
 
 import * as fs from "fs";
 import * as path from "path";
